@@ -1,2 +1,2 @@
 #!/bin/bash
-New file integration
+New file integration for Jira 
